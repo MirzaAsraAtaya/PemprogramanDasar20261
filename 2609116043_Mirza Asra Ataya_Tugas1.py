@@ -185,7 +185,7 @@ def pertemuan_15():
 # Menu utama: while menjaga menu tetap berjalan
 def menu_utama():
     while True:
-        print("\n===== SILAK: LOST & FOUND =====")
+        print("\n============= LOST & FOUND =============")
         print("1. Pertemuan 9 - Perulangan")
         print("2. Pertemuan 10 - Tipe data dan operator")
         print("3. Pertemuan 11 - Array dinamis")
